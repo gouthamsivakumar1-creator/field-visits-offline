@@ -11,8 +11,6 @@ when the network drops.
   network. It survives app restarts and is pushed to the server in the
   background, with retries, whenever there is signal.
 
-<!-- Screen recording: add the link here -->
-
 ## Run it
 
 Requirements: Flutter 3.44+ (Dart 3.12+), plus an iOS simulator or Android
@@ -139,4 +137,4 @@ lib/
 
 The core brief is complete, with sync/retry unit tests and an offline-to-online
 device integration test.
-The shop-front photo stretch was not done. The screen recording link is above.
+The shop-front photo and screen recording stretches were not done.
